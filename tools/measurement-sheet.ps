@@ -1,0 +1,51 @@
+%!PS
+<< /PageSize [612 792] >> setpagedevice
+/F  {/Helvetica findfont exch scalefont setfont} def
+/FB {/Helvetica-Bold findfont exch scalefont setfont} def
+/ctr {dup stringwidth pop 2 div neg 0 rmoveto show} def
+0.6 setlinewidth
+% Border: outer edge exactly 0.25in (18pt) from each paper edge
+18.3 18.3 575.4 755.4 rectstroke
+% 4in square centred
+162.3 252.3 287.4 287.4 rectstroke
+1.2 setlinewidth
+% --- measurement ticks on the border ---
+% A, B: left side (near top / near bottom)
+18 702 moveto 42 702 lineto stroke   14 FB 46 697 moveto (A) show
+18  90 moveto 42  90 lineto stroke   46  85 moveto (B) show
+% C, D: right side
+570 702 moveto 594 702 lineto stroke 556 697 moveto (C) show
+570  90 moveto 594  90 lineto stroke 556  85 moveto (D) show
+% E, F: top side (near left / near right)
+90 774 moveto 90 750 lineto stroke   90 737 moveto (E) ctr
+522 774 moveto 522 750 lineto stroke 522 737 moveto (F) ctr
+% G, H: bottom side
+90 18 moveto 90 42 lineto stroke     90 46 moveto (G) ctr
+522 18 moveto 522 42 lineto stroke   522 46 moveto (H) ctr
+% S1, S2: square sides
+306 524 moveto (S1) ctr
+150 392 moveto (S2) show
+% Title
+16 FB 306 700 moveto (P1606dn MEASUREMENT SHEET) ctr
+9 F 306 686 moveto (Measure in mm with a ruler. Letter paper, printed at 100%.) ctr
+% Legend
+/y 655 def
+/L { 9 F 120 y moveto show /y y 13 sub def } def
+11 FB 120 y moveto (Paper edge to border line  (target 6.4 mm each)) show /y y 15 sub def
+(A = left paper edge to border, at tick A (near top))  L
+(B = left paper edge to border, at tick B (near bottom))  L
+(C = right paper edge to border, at tick C (near top))  L
+(D = right paper edge to border, at tick D (near bottom))  L
+(E = top paper edge to border, at tick E (near left))  L
+(F = top paper edge to border, at tick F (near right))  L
+(G = bottom paper edge to border, at tick G (near left))  L
+(H = bottom paper edge to border, at tick H (near right))  L
+/y 225 def
+11 FB 120 y moveto (Sizes  (outside edge to outside edge)) show /y y 15 sub def
+(S1 = square width, top side  (target 101.6 mm))  L
+(S2 = square height, left side  (target 101.6 mm))  L
+(W = border width, across the middle  (target 203.2 mm))  L
+(T = border height, down the middle  (target 266.7 mm))  L
+/y 150 def
+(A vs B and E vs F show the tilt. W and T show any stretching.)  L
+showpage
